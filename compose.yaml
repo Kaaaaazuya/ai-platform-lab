@@ -73,7 +73,7 @@ services:
 
   # ---------- AI Gateway (Envoy AI Gateway / Agent Router) ----------
   aigw:
-    image: envoyproxy/ai-gateway-cli:v1.2.1
+    image: envoyproxy/ai-gateway-cli:v1.3.0
     command: ["run"]
     environment:
       # 設定ファイルなしで起動すると、OpenAI互換のバックエンド（Ollama）向け設定を自動生成する
